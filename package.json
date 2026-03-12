@@ -1,0 +1,28 @@
+{
+  "name": "anticall",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-navigation/bottom-tabs": "^7.15.5",
+    "@react-navigation/native": "^7.1.33",
+    "expo": "^55.0.6",
+    "expo-secure-store": "~55.0.8",
+    "expo-system-ui": "~55.0.0",
+    "expo-status-bar": "~55.0.4",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-native-get-random-values": "~1.11.0",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native": "0.83.2"
+  },
+  "devDependencies": {
+    "patch-package": "^8.0.1"
+  }
+}
