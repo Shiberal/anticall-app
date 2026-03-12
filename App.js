@@ -18,7 +18,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { TouchableOpacity, Text, ScrollView } from 'react-native';
 import { apiFetch, getBlockerEnabled, saveBlockerEnabled, getAllowlist, addToAllowlist, removeFromAllowlist, getBlockAll, saveBlockAll, getRateBasedBlock, saveRateBasedBlock, getBlockSurely, saveBlockSurely, getBlockRegional, saveBlockRegional, getHomeRegion, saveHomeRegion, getCachedBlocklist, saveCachedBlocklist, getBlocklistLastUpdate, getCachedReports, saveCachedReports } from './src/utils/api';
 
-const getDefaultServerEndpoint = () => 'http://192.168.188.86:3000';
+const getDefaultServerEndpoint = () => 'https://blocklist.cool.errline5.org';
 import { syncBlocklist, syncAllowlist, syncBlockAll, syncBlockRegional, requestCallScreeningRole, getCallLogs } from './src/BlocklistBridge';
 import RecentCallsScreen from './src/screens/RecentCallsScreen';
 import BlocklistScreen from './src/screens/BlocklistScreen';
@@ -52,7 +52,7 @@ const Tab = createBottomTabNavigator();
 export default function App() {
   const [blockerEnabled, setBlockerEnabledState] = useState(true);
   const [servers, setServers] = useState([
-    { id: '1', endpoint: getDefaultServerEndpoint(), name: 'Local Server', isActive: true },
+    { id: '1', endpoint: getDefaultServerEndpoint(), name: 'Blocklist.cool', isActive: true },
   ]);
   const [showAddServer, setShowAddServer] = useState(false);
   const [newServerUrl, setNewServerUrl] = useState('');
